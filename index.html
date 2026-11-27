@@ -1,0 +1,279 @@
+<!doctype html>
+<html lang="hu" data-v="a">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Mészáros Ágnes – pszichológus (látványterv)</title>
+<meta name="description" content="Mészáros Ágnes pszichológus bemutatkozó oldala: végzettség, szemlélet, témák és módszerek, az első alkalom, tudnivalók és elérhetőség.">
+<meta name="theme-color" content="#F3EEE5">
+<link rel="icon" href="data:,">
+<link rel="preload" href="fonts/eb-garamond-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script>
+  /* Csak a látványtervhez: színváltozat választása (?v=a|b|c). A végleges oldalon nincs szkript. */
+  (function () {
+    var v = (new URLSearchParams(location.search).get('v') || 'a').toLowerCase();
+    if (!/^[abc]$/.test(v)) v = 'a';
+    document.documentElement.setAttribute('data-v', v);
+    var theme = { a: '#F3EEE5', b: '#3C4623', c: '#EFE6D7' }[v];
+    document.querySelector('meta[name="theme-color"]').setAttribute('content', theme);
+    document.addEventListener('DOMContentLoaded', function () {
+      document.querySelectorAll('[data-pick]').forEach(function (a) {
+        if (a.getAttribute('data-pick') === v) a.setAttribute('aria-current', 'true');
+      });
+      var label = { a: '„A” – bézs alap, okkerzöld hangsúly (ajánlott)', b: '„B” – törtfehér alap, sötét okkerzöld sávok', c: '„C” – mélyebb bézs, rozsdabarna hangsúly' }[v];
+      var el = document.getElementById('mock-label');
+      if (el) el.textContent = label;
+    });
+  })();
+</script>
+</head>
+<body>
+<a class="skip" href="#tartalom">Ugrás a tartalomra</a>
+
+<div class="mock-bar" role="note" aria-label="Látványterv">
+  <div class="wrap">
+    <p><strong>Látványterv, 1. kör – nem végleges.</strong> Színváltozat: <span id="mock-label">„A” – bézs alap, okkerzöld hangsúly (ajánlott)</span>. A <span class="ph">kiemelt, szögletes zárójeles</span> részek helyére Ágnes adatai kerülnek.</p>
+    <ul aria-label="Színváltozatok">
+      <li><a href="?v=a" data-pick="a">A</a></li>
+      <li><a href="?v=b" data-pick="b">B</a></li>
+      <li><a href="?v=c" data-pick="c">C</a></li>
+    </ul>
+  </div>
+</div>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="#">Mészáros Ágnes<small>pszichológus</small></a>
+    <nav class="nav" aria-label="Fő navigáció">
+      <ul>
+        <li><a href="#rolam">Rólam</a></li>
+        <li><a href="#temak">Témák</a></li>
+        <li><a href="#elso-alkalom">Első alkalom</a></li>
+        <li><a href="#tudnivalok">Tudnivalók</a></li>
+        <li><a href="#kapcsolat">Kapcsolat</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="tartalom">
+
+  <section class="hero" aria-labelledby="cim">
+    <div class="wrap">
+      <div>
+        <h1 id="cim">Mészáros Ágnes</h1>
+        <p class="role"><span class="ph">[pszichológus – a pontos szakmai megnevezés]</span></p>
+        <p class="lead"><span class="ph">[Egy-két bemutatkozó mondat Ágnestől: kinek és miben segít, milyen légkört kínál a közös munkához.]</span></p>
+        <ul class="facts">
+          <li><span class="ph">[Város, kerület]</span></li>
+          <li><span class="ph">[Személyesen és online]</span></li>
+        </ul>
+        <div class="actions">
+          <a class="btn btn-primary" href="#kapcsolat">Írjon nekem</a>
+          <a class="btn btn-secondary" href="#elso-alkalom">Az első alkalomról</a>
+        </div>
+      </div>
+      <figure class="portrait">
+        <div class="frame" role="img" aria-label="Ide kerül Mészáros Ágnes portréja"><span><strong>Fotó helye</strong>álló kép, kb. 4:5 arányban</span></div>
+      </figure>
+    </div>
+  </section>
+
+  <section class="section" id="rolam" aria-labelledby="rolam-cim">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Rólam</p>
+        <h2 id="rolam-cim">Végzettségem és szemléletem</h2>
+      </div>
+      <div class="two-col">
+        <div>
+          <h3>Végzettségek</h3>
+          <ul class="cv">
+            <li><span class="year"><span class="ph">[év]</span></span><span><span class="ph">[Pszichológus mesterképzés – egyetem neve]</span></span></li>
+            <li><span class="year"><span class="ph">[év]</span></span><span><span class="ph">[Szakirányú továbbképzés – intézmény]</span></span></li>
+            <li><span class="year"><span class="ph">[év]</span></span><span><span class="ph">[Módszerspecifikus képzés neve]</span></span></li>
+            <li><span class="year"><span class="ph">[év]</span></span><span><span class="ph">[További képzés, tanfolyam]</span></span></li>
+          </ul>
+          <p class="small">Szakmai tagság: <span class="ph">[szervezet neve, ha van]</span></p>
+        </div>
+        <div class="prose">
+          <h3>Szakmai attitűd</h3>
+          <p><span class="ph">[Ágnes saját szavaival, két-három rövid bekezdésben: hogyan tekint a segítő kapcsolatra, mi fontos számára a közös munkában, milyen légkört szeretne teremteni.]</span></p>
+          <p><span class="ph">[Például: mit jelent számára az elfogadás, a kíváncsiság, a kliens saját tempójának tisztelete.]</span></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt" id="temak" aria-labelledby="temak-cim">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Szolgáltatások</p>
+        <h2 id="temak-cim">Témák, amelyekkel foglalkozom</h2>
+        <p><span class="ph">[Rövid bevezető: kikkel dolgozik (pl. felnőttekkel, egyéni formában), és mire számíthat, aki megkeresi.]</span></p>
+      </div>
+      <ul class="topics">
+        <li><span class="ph">[Szorongás, stressz]</span></li>
+        <li><span class="ph">[Önértékelés, önbizalom]</span></li>
+        <li><span class="ph">[Párkapcsolati kérdések]</span></li>
+        <li><span class="ph">[Gyász, veszteség, válás]</span></li>
+        <li><span class="ph">[Elakadás, döntési helyzetek]</span></li>
+        <li><span class="ph">[Kiégés, munkahelyi nehézségek]</span></li>
+        <li><span class="ph">[Életszakasz-váltások]</span></li>
+        <li><span class="ph">[Családi kapcsolatok]</span></li>
+      </ul>
+
+      <h3 class="subhead">Módszerek, amelyekkel dolgozom</h3>
+      <dl class="methods">
+        <div><dt><span class="ph">[Módszer neve]</span></dt><dd><span class="ph">[Egy-két mondat: mit jelent a gyakorlatban, kinek és mikor ajánlott.]</span></dd></div>
+        <div><dt><span class="ph">[Módszer neve]</span></dt><dd><span class="ph">[Egy-két mondat: mit jelent a gyakorlatban, kinek és mikor ajánlott.]</span></dd></div>
+        <div><dt><span class="ph">[Módszer neve]</span></dt><dd><span class="ph">[Egy-két mondat: mit jelent a gyakorlatban, kinek és mikor ajánlott.]</span></dd></div>
+      </dl>
+      <p class="format"><strong>A közös munka formája:</strong> <span class="ph">[személyesen és/vagy online]</span> · <span class="ph">[egy alkalom hossza, pl. 50 perc]</span> · <span class="ph">[gyakoriság, pl. hetente]</span></p>
+    </div>
+  </section>
+
+  <section class="section" id="elso-alkalom" aria-labelledby="elso-cim">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Első alkalom</p>
+        <h2 id="elso-cim">Amit az első alkalomról tudni érdemes</h2>
+      </div>
+      <div class="two-col">
+        <div class="prose">
+          <p>Az első találkozás elsősorban ismerkedés. Elmondhatja, mi hozta, és miben szeretne változást, Ön pedig bármit megkérdezhet a munkámról. Nem kell előre felkészülnie, és nem kell mindent elmondania: Ön dönti el, mennyit és milyen tempóban oszt meg.</p>
+          <p>Az első egy-két alkalom végén közösen megbeszéljük, tudok-e segíteni, és ha igen, milyen formában: milyen gyakran találkozunk, és nagyjából mennyi ideig tarthat a közös munka. Ha úgy látom, hogy más szakember vagy más segítségi forma szolgálná jobban, ezt őszintén elmondom, és segítek a továbblépésben.</p>
+          <p>Az első alkalom semmire nem kötelez: a folytatásról Ön dönt.</p>
+        </div>
+        <aside class="box" aria-labelledby="gyakorlati-cim">
+          <h3 id="gyakorlati-cim">Gyakorlati tudnivalók</h3>
+          <dl class="facts-list">
+            <div><dt>Időtartam</dt><dd><span class="ph">[pl. 50 perc]</span></dd></div>
+            <div><dt>Helyszín</dt><dd><span class="ph">[rendelő címe]</span> vagy online <span class="ph">[platform]</span></dd></div>
+            <div><dt>Díj</dt><dd><span class="ph">[összeg / alkalom, fizetési mód – ha szeretné feltüntetni]</span></dd></div>
+            <div><dt>Lemondás</dt><dd><span class="ph">[pl. legkésőbb 24 órával előtte, díjmentesen]</span></dd></div>
+            <div><dt>Időpont</dt><dd>e-mailben egyeztetünk</dd></div>
+          </dl>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt" id="tudnivalok" aria-labelledby="tudni-cim">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Tudnivalók</p>
+        <h2 id="tudni-cim">Mit várhat el a pszichológustól?</h2>
+      </div>
+      <ul class="expect">
+        <li><h3>Titoktartás</h3><p>Amit elmond, az köztünk marad. Kivételt csak a jogszabályban és az etikai kódexben meghatározott helyzetek jelentenek (például közvetlen életveszély); ezekről az első alkalommal tájékoztatom.</p></li>
+        <li><h3>Világos keretek</h3><p>Az időpont, az időtartam, a díj és a lemondás szabályai előre egyeztetettek, és mindkettőnkre vonatkoznak.</p></li>
+        <li><h3>Elfogadó légkör</h3><p>Bármiről beszélhet anélkül, hogy minősítené, kioktatná vagy megszégyenítené Önt.</p></li>
+        <li><h3>Érthető tájékoztatás</h3><p>Elmondom, hogyan dolgozom, mit várhat a folyamattól, és mit nem. Kérdezhet, és érthető választ kap.</p></li>
+        <li><h3>Kompetenciahatárok</h3><p>Csak olyan feladatot vállalok, amelyhez megvan a képzettségem. Ha másra van szükség, megfelelő szakembert ajánlok.</p></li>
+        <li><h3>Szakmai kontroll</h3><p>A gondos munka része, hogy szükség esetén tapasztalt kollégával konzultálok (szupervízió). Ilyenkor az Ön személye nem azonosítható.</p></li>
+      </ul>
+
+      <h3 class="subhead">További tudnivalók</h3>
+      <div class="more">
+        <details>
+          <summary>Amit nem kell elviselnie</summary>
+          <div class="content">
+            <p>A pszichológus és a kliens kapcsolatában az alábbiak egyike sem elfogadható:</p>
+            <ul class="nolist">
+              <li>megszégyenítés, lekezelés, kioktatás vagy ítélkezés;</li>
+              <li>hogy a szakember a saját világnézetét, vallási vagy politikai meggyőződését ráerőltesse;</li>
+              <li>nyomásgyakorlás a folytatásra, további alkalmak vagy termékek megvásárlására;</li>
+              <li>bármilyen szexuális vagy romantikus közeledés – ennek elkerülése minden esetben a szakember felelőssége;</li>
+              <li>kettős kapcsolat: baráti, üzleti vagy egyéb viszony a közös munka mellett;</li>
+              <li>a titoktartás megsértése;</li>
+              <li>gyógyulásra vagy gyors eredményre tett ígéret;</li>
+              <li>hogy a módszerről, a keretekről vagy a díjról feltett kérdéseire ne kapjon érthető választ.</li>
+            </ul>
+            <p class="note">Ha ilyet tapasztal, joga van befejezni a közös munkát, és panasszal fordulhat <span class="ph">[az illetékes szakmai etikai bizottsághoz – Ágnes pontosítja]</span>.</p>
+          </div>
+        </details>
+        <details>
+          <summary>Etikai alapelvek</summary>
+          <div class="content">
+            <p>Munkám során a <span class="ph">[pszichológusok szakmai etikai kódexe – pontos megnevezés]</span> szerint dolgozom. A legfontosabb elvek:</p>
+            <ul class="nolist">
+              <li>titoktartás és a személyes adatok védelme;</li>
+              <li>az Ön önrendelkezésének tisztelete: Ön dönt arról, mit oszt meg, és meddig tart a közös munka;</li>
+              <li>tájékoztatáson alapuló beleegyezés: a közös munka kereteiről előre megállapodunk;</li>
+              <li>a szakmai kompetenciahatárok betartása;</li>
+              <li>a kettős kapcsolatok kerülése;</li>
+              <li>folyamatos szakmai fejlődés és szupervízió.</li>
+            </ul>
+          </div>
+        </details>
+        <details>
+          <summary>Ki kicsoda? Pszichológus, pszichiáter, pszichoterapeuta</summary>
+          <div class="content">
+            <dl class="who">
+              <div><dt>Pszichológus</dt><dd>Egyetemi pszichológus-diplomával (mesterképzés) rendelkező szakember. Pszichológiai tanácsadással, felméréssel, fejlesztéssel foglalkozik. Nem orvos, gyógyszert nem írhat fel.</dd></div>
+              <div><dt>Szakpszichológus</dt><dd>A pszichológusi diploma után többéves szakirányú képzést is elvégzett valamely területen (például tanácsadás, klinikai, iskola-, munka- és szervezetpszichológia).</dd></div>
+              <div><dt>Klinikai szakpszichológus</dt><dd>Egészségügyi szakképesítéssel rendelkező szakpszichológus, aki a lelki zavarok pszichológiai vizsgálatával és kezelésével foglalkozik.</dd></div>
+              <div><dt>Pszichoterapeuta</dt><dd>Magyarországon a pszichoterápia egészségügyi tevékenység. A pszichoterapeuta szakképesítést orvos (jellemzően pszichiáter) vagy klinikai szakpszichológus szerezheti meg.</dd></div>
+              <div><dt>Pszichiáter</dt><dd>Orvos, pszichiátriai szakorvosi végzettséggel. Diagnózist állít fel, gyógyszert írhat fel, és szükség esetén kórházi kezelést kezdeményez.</dd></div>
+              <div><dt>Coach, életvezetési tanácsadó</dt><dd>Ezek a megnevezések nem kötődnek pszichológusi végzettséghez. Érdemes rákérdezni, milyen képzettség áll mögöttük.</dd></div>
+            </dl>
+            <p class="note">Mindegyik szakember a saját végzettsége keretein belül dolgozik. Ha a közös munka során kiderül, hogy orvosi kivizsgálásra, gyógyszeres kezelésre vagy pszichoterápiára van szükség, ezt jelzem, és segítek megtalálni a megfelelő szakembert.</p>
+          </div>
+        </details>
+        <details>
+          <summary>Tanácsadás vagy terápia?</summary>
+          <div class="content">
+            <div class="compare">
+              <div><h4>Pszichológiai tanácsadás</h4><p>Egy konkrét élethelyzetre, elakadásra vagy döntésre irányul. Jellemzően rövidebb folyamat, és az Ön meglévő erőforrásaira építve támogatja a megoldáskeresést.</p></div>
+              <div><h4>Pszichoterápia</h4><p>Mélyebb, gyakran hosszabb folyamat, amely tartós tünetek, lelki zavarok kezelésére irányul. Egészségügyi tevékenység, csak megfelelő szakképesítéssel végezhető.</p></div>
+            </div>
+            <p>A határ nem mindig éles. Az első alkalmakon közösen tisztázzuk, melyik forma illik az Ön helyzetéhez.</p>
+          </div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="kapcsolat" aria-labelledby="kapcsolat-cim">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Kapcsolat</p>
+        <h2 id="kapcsolat-cim">Írjon nekem</h2>
+      </div>
+      <div class="contact-grid">
+        <div class="prose">
+          <p>Időpontot e-mailben egyeztetünk. Írja meg röviden, milyen témában keres, és mely napokon, időpontokban lenne alkalmas Önnek. <span class="ph">[Általában két munkanapon belül]</span> válaszolok.</p>
+          <dl class="contact-list">
+            <div><dt>E-mail</dt><dd><a href="#kapcsolat"><span class="ph">[e-mail-cím]</span></a></dd></div>
+            <div><dt>Telefon</dt><dd><span class="ph">[telefonszám – ha szeretné megadni]</span></dd></div>
+            <div><dt>Rendelő</dt><dd><span class="ph">[cím]</span></dd></div>
+            <div><dt>Online</dt><dd><span class="ph">[igen / nem, platform]</span></dd></div>
+          </dl>
+          <p class="small">Kérem, az első levélben még ne írjon részletes egészségügyi információt; ezekről személyesen beszélünk.</p>
+          <a class="btn btn-primary" href="#kapcsolat">Levél írása</a>
+        </div>
+        <aside class="crisis" aria-labelledby="krizis-cim">
+          <h3 id="krizis-cim">Ha most azonnal segítségre van szüksége</h3>
+          <p>E-mailre nem tudok azonnal válaszolni. Ha Ön vagy más közvetlen veszélyben van, hívja a <a class="tel" href="tel:112">112</a>-es segélyhívó számot.</p>
+          <p>Lelki elsősegély éjjel-nappal, ingyenesen: <a class="tel" href="tel:116123">116-123</a>.</p>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p>© 2026 Mészáros Ágnes</p>
+    <ul>
+      <li><a href="#"><span class="ph">[Adatkezelési tájékoztató]</span></a></li>
+      <li><a href="#"><span class="ph">[Impresszum]</span></a></li>
+    </ul>
+  </div>
+</footer>
+</body>
+</html>
