@@ -1,0 +1,10 @@
+# A webhely fájljai mindig LF sorvégekkel kerülnek a Gitbe (a .htaccess-nek és a szervernek is ez a jó).
+* text=auto eol=lf
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.webp binary
+*.avif binary
+*.ico binary
+*.woff2 binary
+*.pdf binary

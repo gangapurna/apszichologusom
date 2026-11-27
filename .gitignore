@@ -1,0 +1,19 @@
+# Operációs rendszer és OneDrive
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Függőségek és munkafájlok
+node_modules/
+*.log
+tmp/
+
+# Titkok és helyi beállítások: soha ne kerüljenek a Gitbe vagy a GitHubra
+.env
+.env.*
+*.local
+
+# Szerkesztő
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
