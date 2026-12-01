@@ -1,5 +1,6 @@
 /* ==========================================================================
-   Mészáros Ágnes pszichológus – LÁTVÁNYTERV 01 (nem végleges, 2026-11-27)
+   Mészáros Ágnes pszichológus – LÁTVÁNYTERV 01 (nem végleges, 2026-11-27;
+   telefonos főmenü 2026-12-01: a 2. látványterv 1. változata, Gábor döntése)
    Egyetlen stíluslap, mobilról felfelé épül. Színt csak a változókból használj.
    Tiltott színek (Ágnes kérése): kék, lila, rózsaszín, púderrózsaszín –
    ezért a böngésző alapértelmezései (link, fókusz, kijelölés, koppintás) is felül vannak írva.
@@ -37,6 +38,7 @@
   --hero-btn2-hover-bg: rgba(77, 90, 44, 0.08);
   --footer-bg: #E8E0D1;
   --footer-text: var(--text);
+  --header-line: var(--line);        /* a telefonos menüsáv vékony vonalai */
   --serif: "EB Garamond", Georgia, "Times New Roman", serif;
   --sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
   --wrap: 70rem;
@@ -63,6 +65,7 @@ html[data-v="b"] {
   --hero-btn2-hover-bg: rgba(255, 255, 255, 0.1);
   --footer-bg: #3C4623;
   --footer-text: #F4EFE5;
+  --header-line: rgba(244, 239, 229, 0.22);
 }
 
 /* „C” változat: mélyebb bézs, rozsdabarna gombok és linkek, okkerzöld címek */
@@ -146,11 +149,21 @@ a:hover { color: var(--accent); }
 }
 .nav a:visited { color: var(--hero-text); }
 .nav a:hover { color: var(--hero-accent); text-decoration: underline; }
-@media (max-width: 33.99em) {
-  /* telefonon két rendezett sor (3 + 2), hogy egy menüpont ne maradjon árván */
-  .nav ul { display: grid; grid-template-columns: repeat(3, max-content); column-gap: 0.4rem; }
-}
 @media (min-width: 56em) { .nav ul { margin: 0; } }
+/* Telefonon (544 px alatt) rendezett menüsáv: a név alatt vékony vonalak közt két egyforma sor,
+   3 + 2 egyenlő szélességű, középre igazított cellában. A sorok közti vonal miatt a két sor egy
+   egységnek látszik, és jól elválik a névtől. (2. látványterv, 1. menü – Gábor döntése, 2026-12-01) */
+@media (max-width: 33.99em) {
+  .site-header .wrap { row-gap: 0.9rem; }
+  .nav { flex: 1 0 100%; }
+  .nav ul {
+    display: grid; grid-template-columns: repeat(6, 1fr); margin: 0;
+    border-block: 1px solid var(--header-line);
+  }
+  .nav li { grid-column: span 2; }
+  .nav li:nth-child(n+4) { grid-column: span 3; border-top: 1px solid var(--header-line); }
+  .nav a { display: flex; justify-content: center; padding: 0 0.25rem; text-align: center; }
+}
 
 /* 4. NYITÓRÉSZ */
 .hero { background: var(--hero-bg); color: var(--hero-text); padding-block: clamp(1.5rem, 5vw, 4rem) clamp(3rem, 6vw, 4.5rem); }
