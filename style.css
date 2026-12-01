@@ -38,7 +38,8 @@
   --hero-btn2-hover-bg: rgba(77, 90, 44, 0.08);
   --footer-bg: #E8E0D1;
   --footer-text: var(--text);
-  --header-line: var(--line);        /* a telefonos menüsáv vékony vonalai */
+  --header-bg: var(--footer-bg);     /* fejléc: a lábléccel azonos, egy árnyalattal mélyebb sáv a nyitórész fölött */
+  --header-line: #CFC2AA;            /* a telefonos menüsáv vékony vonalai a fejléc színén */
   --serif: "EB Garamond", Georgia, "Times New Roman", serif;
   --sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
   --wrap: 70rem;
@@ -65,6 +66,7 @@ html[data-v="b"] {
   --hero-btn2-hover-bg: rgba(255, 255, 255, 0.1);
   --footer-bg: #3C4623;
   --footer-text: #F4EFE5;
+  --header-bg: #343D1E;              /* egy árnyalattal mélyebb okkerzöld, mint a nyitósáv */
   --header-line: rgba(244, 239, 229, 0.22);
 }
 
@@ -80,6 +82,7 @@ html[data-v="c"] {
   --ph-bg: #E6D7BE;
   --hero-btn2-hover-bg: rgba(138, 68, 38, 0.08);
   --footer-bg: #E4D8C4;
+  --header-line: #CDBC9F;
 }
 
 /* 2. ALAPOK */
@@ -127,7 +130,7 @@ a:hover { color: var(--accent); }
 .wrap { width: 100%; max-width: var(--wrap); margin-inline: auto; padding-inline: var(--gutter); }
 
 /* 3. FEJLÉC */
-.site-header { background: var(--hero-bg); color: var(--hero-text); }
+.site-header { background: var(--header-bg); color: var(--hero-text); }
 .site-header .wrap {
   display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
   gap: 0.25rem 2rem; padding-block: 1rem;
@@ -154,11 +157,12 @@ a:hover { color: var(--accent); }
    3 + 2 egyenlő szélességű, középre igazított cellában. A sorok közti vonal miatt a két sor egy
    egységnek látszik, és jól elválik a névtől. (2. látványterv, 1. menü – Gábor döntése, 2026-12-01) */
 @media (max-width: 33.99em) {
-  .site-header .wrap { row-gap: 0.9rem; }
+  /* a menü alját a fejléc színes sávjának széle zárja le, ezért ott nincs külön vonal */
+  .site-header .wrap { row-gap: 0.9rem; padding-bottom: 0.25rem; }
   .nav { flex: 1 0 100%; }
   .nav ul {
     display: grid; grid-template-columns: repeat(6, 1fr); margin: 0;
-    border-block: 1px solid var(--header-line);
+    border-top: 1px solid var(--header-line);
   }
   .nav li { grid-column: span 2; }
   .nav li:nth-child(n+4) { grid-column: span 3; border-top: 1px solid var(--header-line); }
@@ -166,7 +170,7 @@ a:hover { color: var(--accent); }
 }
 
 /* 4. NYITÓRÉSZ */
-.hero { background: var(--hero-bg); color: var(--hero-text); padding-block: clamp(1.5rem, 5vw, 4rem) clamp(3rem, 6vw, 4.5rem); }
+.hero { background: var(--hero-bg); color: var(--hero-text); padding-block: clamp(2rem, 5vw, 4rem) clamp(3rem, 6vw, 4.5rem); }
 .hero .wrap { display: grid; gap: 3rem; align-items: center; }
 /* tableten (álló iPad, 768 px) is egymás mellett a szöveg és a fotó */
 @media (min-width: 46em) { .hero .wrap { grid-template-columns: 1.15fr 0.85fr; gap: clamp(2rem, 5vw, 4rem); } }
